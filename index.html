@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname.indexOf('tailorqueen')>-1){location.replace('https://tailorqueen.com'+location.pathname+location.hash)}</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tailor Queen – Silk Culture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf6ef,#17120d);--bg2:light-dark(#f1e8da,#211a13);--ink:light-dark(#3a2a1a,#efe5d6);--soft:light-dark(#6e5a44,#c9b9a2);--gold:light-dark(#9a7326,#d8b36a);--line:light-dark(#dccaa8,#4a3b28);--deep:#2a1d12}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:26px}
+img{display:block;max-width:100%}a{color:inherit}html{scroll-behavior:smooth;scroll-padding-top:72px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.kicker{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--gold);margin:0 0 .3em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:500 15px Jost,sans-serif;letter-spacing:.04em;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold)}
+.brand b{font:500 19px Cinzel,serif;letter-spacing:.06em;color:var(--ink)}
+.brand svg{width:34px;height:auto}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;padding:10px 0}nav ul a:hover{color:var(--gold)}
+@media(max-width:760px){nav ul{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="Tailor Queen">
+    <svg viewBox="0 0 64 40" fill="currentColor" aria-hidden="true"><path d="M6 14l9 9 8-13 9 11 9-11 8 13 9-9-4 18H10z"/><rect x="10" y="33" width="44" height="4" rx="1"/><circle cx="6" cy="12" r="2.6"/><circle cx="23" cy="8" r="2.6"/><circle cx="41" cy="8" r="2.6"/><circle cx="58" cy="12" r="2.6"/><path d="M32 2l3 6-3 5-3-5z"/></svg>
+    <b>Tailor Queen</b>
+  </a>
+  <ul>
+    <li><a href="#collezione">Collezione 2027</a></li>
+    <li><a href="#storia">La storia</a></li>
+    <li><a href="#materiali">I materiali</a></li>
+    <li><a href="#boutique">Per le boutique</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:grid;align-items:end;background:#e9dcc6 url(img/hero.jpg) 70% 20%/cover no-repeat;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,29,18,.78) 0%,rgba(42,29,18,.45) 45%,rgba(42,29,18,0) 75%),linear-gradient(0deg,rgba(42,29,18,.55),transparent 45%)}
+.hero .wrap{position:relative;width:100%;padding-block:clamp(48px,10vh,110px)}
+.hero .crown{width:72px;color:#e0bd72;margin-bottom:14px}
+.hero h1{font:500 clamp(46px,8vw,96px)/1 Cinzel,serif;letter-spacing:.03em;margin:0}
+.hero .tag{font:italic 400 clamp(24px,3.4vw,36px) "Cormorant Garamond",serif;color:#f0d79f;margin:.3em 0 .2em}
+.hero .where{font-size:15px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin:0 0 28px}
+.soon{display:inline-block;border:1px solid #e0bd72;color:#f6e7c4;padding:6px 16px;font-size:14px;letter-spacing:.12em;margin-bottom:26px}
+.hero p.lead{max-width:30em;font-size:18px;margin:0 0 28px;color:#f7efe3}
+.hero .btn.ghost{color:#fff;border-color:#fff}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <svg class="crown" viewBox="0 0 64 40" fill="currentColor" aria-hidden="true"><path d="M6 14l9 9 8-13 9 11 9-11 8 13 9-9-4 18H10z"/><rect x="10" y="33" width="44" height="4" rx="1"/><circle cx="6" cy="12" r="2.6"/><circle cx="23" cy="8" r="2.6"/><circle cx="41" cy="8" r="2.6"/><circle cx="58" cy="12" r="2.6"/><path d="M32 2l3 6-3 5-3-5z"/></svg>
+    <h1>Tailor Queen</h1>
+    <p class="tag">Silk Culture</p>
+    <p class="where">Lugano</p>
+    <span class="soon">Coming soon · Collezione Primavera/Estate 2027</span>
+    <p class="lead">Capi in seta pregiata, nati nelle sartorie di Hoi An e pensati per le donne del Ticino. Esclusivi, in quantità limitate, accessibili.</p>
+    <div class="row">
+      <a class="btn" href="#collezione">Scopri la collezione</a>
+      <a class="btn ghost" href="#avvisami">Avvisami al lancio</a>
+    </div>
+  </div>
+</header>
+
+<style>
+#collezione{padding-block:clamp(64px,9vw,110px)}
+.colhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:34px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-size:20px;cursor:pointer}
+.arrows button:hover{background:var(--gold);color:#fff}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
+.card{flex:0 0 clamp(220px,26vw,300px);scroll-snap-align:start;margin:0}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;background:var(--bg2)}
+.card figcaption{padding-top:12px}
+.card b{display:block;font:500 22px/1.2 "Cormorant Garamond",serif}
+.card span{font-size:14px;color:var(--soft)}
+</style>
+<section id="collezione">
+  <div class="wrap">
+    <div class="colhead">
+      <div><p class="kicker">Anteprima</p><h2>Collezione Primavera/Estate 2027</h2></div>
+      <div class="arrows"><button id="prev" aria-label="Precedente">←</button><button id="next" aria-label="Successivo">→</button></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Capi della collezione"></div>
+  </div>
+</section>
+
+<style>
+#storia{background:var(--bg2);padding-block:clamp(64px,9vw,110px)}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:start}
+.story p{color:var(--soft);margin:0 0 1em}
+.story .quote{font:italic 400 clamp(26px,3.2vw,36px)/1.25 "Cormorant Garamond",serif;color:var(--gold);border-left:1px solid var(--gold);padding-left:22px;margin:0 0 28px}
+.trip{display:flex;align-items:center;gap:14px;font:500 20px Cinzel,serif;color:var(--ink);margin:6px 0 26px;flex-wrap:wrap}
+.trip i{flex:1;min-width:40px;height:1px;background:var(--gold)}
+@media(max-width:820px){.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="storia">
+  <div class="wrap story">
+    <div>
+      <p class="kicker">La storia</p>
+      <h2>Due donne, due culture, una visione condivisa</h2>
+      <div class="trip">Hoi An <i></i> Lugano</div>
+      <p class="quote">Perché esclusivo non significa irraggiungibile.</p>
+    </div>
+    <div>
+      <p>Tutto comincia con un viaggio in Vietnam. Nelle sartorie di Hoi An, Daniela scopre un mondo di sete preziose, cuciture precise e mani esperte capaci di trasformare un tessuto in qualcosa di unico.</p>
+      <p>Tornata a Lugano, mostra i capi realizzati su misura all'amica Roberta. Da una semplice condivisione nasce un dialogo creativo e poi un progetto comune: portare quella bellezza in Ticino.</p>
+      <p>Insieme ripartono per Hoi An. Una settimana tra artigiani, tessuti, fodere, bottoni e finiture, fino ai primi modelli campione: l'incontro tra visione europea e sapere artigianale orientale.</p>
+      <p>Seta, cotone e cashmere: fibre naturali scelte per la loro morbidezza sulla pelle, lavorate con cura sartoriale e prodotte in quantità limitate.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#materiali{padding-block:clamp(64px,9vw,110px)}
+.mat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,80px);align-items:center}
+.mat img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.mat p.i{color:var(--soft)}
+.fib{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.fib div{border-top:1px solid var(--gold);padding-top:12px}
+.fib b{display:block;font:500 24px "Cormorant Garamond",serif}
+.fib span{font-size:15px;color:var(--soft)}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;margin-top:clamp(48px,7vw,80px)}
+.vals div{background:var(--bg2);padding:24px}
+.vals b{display:block;font:500 24px "Cormorant Garamond",serif;margin-bottom:4px}
+.vals span{color:var(--soft);font-size:16px}
+@media(max-width:820px){.mat{grid-template-columns:minmax(0,1fr)}.fib{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="materiali">
+  <div class="wrap">
+    <div class="mat">
+      <img src="img/etichetta.jpg" alt="Etichetta Tailor Queen con corona dorata su raso avorio" loading="lazy">
+      <div>
+        <p class="kicker">I materiali</p>
+        <h2>La qualità si sente sulla pelle</h2>
+        <p class="i">Fibre naturali scelte per la loro morbidezza e per la piacevole sensazione di benessere che regalano. Perché il vero lusso è anche il piacere di ciò che sentiamo addosso.</p>
+        <div class="fib">
+          <div><b>Seta</b><span>Luminosa e leggera, il cuore delle nostre collezioni.</span></div>
+          <div><b>Cotone</b><span>Fresco e naturale, per i capi di ogni giorno.</span></div>
+          <div><b>Cashmere</b><span>Morbido e avvolgente, nei tagli sartoriali.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="vals">
+      <div><b>Ricerca</b><span>Ogni capo nasce dall'amore per i tessuti pregiati e per i dettagli che fanno la differenza.</span></div>
+      <div><b>Sartorialità</b><span>Fodere, bottoni, cuciture e finiture scelti uno a uno con gli artigiani di Hoi An.</span></div>
+      <div><b>Quantità limitate</b><span>Pochi pezzi per modello, per custodire l'unicità di ogni capo.</span></div>
+      <div><b>Accessibile</b><span>Un equilibrio tra bellezza, qualità e prezzo: esclusivo non significa irraggiungibile.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#boutique{background:var(--bg2);padding-block:clamp(56px,8vw,90px)}
+#boutique .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+#boutique p{color:var(--soft)}
+@media(max-width:820px){#boutique .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="boutique">
+  <div class="wrap">
+    <div><p class="kicker">Per le boutique</p><h2>Una filosofia da condividere</h2></div>
+    <div>
+      <p>Desideriamo incontrare boutique indipendenti che si riconoscano nei nostri valori: tessuti pregiati, qualità sartoriale e capi in quantità limitate, capaci di distinguersi.</p>
+      <p>Insieme, per rendere l'esclusività un piacere da vivere, non un privilegio riservato a pochi.</p>
+      <a class="btn ghost" href="#contatti">Contattateci</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#avvisami{background:var(--deep);color:#f3e7d3;padding-block:clamp(64px,9vw,100px);text-align:center}
+#avvisami h2{color:#fff}
+#avvisami p{color:#e0d1b8;max-width:36em;margin:0 auto 26px}
+#avvisami .kicker{color:#e0bd72}
+form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:560px;margin:0 auto}
+input{flex:1 1 260px;min-height:48px;padding:0 16px;font:16px Jost,sans-serif;border:1px solid #8a7354;background:#211a13;color:#fff}
+input::placeholder{color:#a8977d}
+#avvisami .btn{background:#c9a25a;border-color:#c9a25a}
+#msg{min-height:1.6em;margin-top:14px;color:#f0d79f}
+.small{font-size:13px;color:#a8977d;margin-top:8px}
+</style>
+<section id="avvisami">
+  <div class="wrap">
+    <p class="kicker">Coming soon</p>
+    <h2>Siate le prime a scoprire la collezione</h2>
+    <p>Lasciateci la vostra e-mail: vi avviseremo all'apertura del negozio online e delle presentazioni private a Lugano.</p>
+    <form id="f"><input id="em" type="email" required placeholder="La vostra e-mail" aria-label="E-mail"><button class="btn" type="submit">Avvisatemi</button></form>
+    <div id="msg" role="status"></div>
+    <p class="small">Oppure scriveteci direttamente a info@tailorqueen.com</p>
+  </div>
+</section>
+
+<style>
+footer{padding-block:56px 40px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer h3{font:500 18px Cinzel,serif;letter-spacing:.05em;margin-bottom:10px}
+footer p{margin:0;color:var(--soft);font-size:15px}
+.copy{text-align:center;font-size:13px;color:var(--soft);margin-top:40px}
+</style>
+<footer id="contatti">
+  <div class="wrap">
+    <div><h3>Tailor Queen</h3><p>Silk Culture<br>Lugano, Svizzera</p></div>
+    <div><h3>Fondatrici</h3><p>Daniela e Roberta</p></div>
+    <div><h3>Contatti</h3><p>info@tailorqueen.com<br>Instagram @tailorqueenlugano</p><p class="small" style="color:var(--soft)">Indirizzi provvisori</p></div>
+  </div>
+  <p class="copy">© 2026 Tailor Queen · Lugano</p>
+</footer>
+
+<script>
+{
+const items=[
+ ['top-bianco','Top bianco','90% seta, 10% poliestere'],
+ ['camicia-classica','Camicia classica','90% seta, 10% poliestere'],
+ ['maglia-jacquard','Maglia jacquard','80% seta, 20% poliestere'],
+ ['giacca-chanel','Giacca modello Chanel','50% seta, 40% poliestere, 10% viscosa'],
+ ['spolverino','Spolverino','50% seta, 40% poliestere, 10% viscosa'],
+ ['camicia-coreana','Camicia coreana','80% seta, 20% poliestere'],
+ ['completo-bianco-nero','Completo bianco e nero','90% cotone, 10% seta'],
+ ['maglia-collo-rigido','Maglia collo rigido','50% cotone, 50% cashmere'],
+ ['blazer-beige','Blazer e pantaloni','50% cotone, 50% cashmere'],
+ ['blazer-nero','Blazer e pantaloni neri','50% cotone, 50% cashmere'],
+ ['gonna-portafoglio','Gonna corta portafoglio','50% cotone, 50% cashmere'],
+ ['training-nero','Training nero','90% seta, 10% poliestere']
+];
+const track=document.getElementById('track');
+track.innerHTML=items.map(i=>`<figure class="card"><img src="img/${i[0]}.jpg" alt="${i[1]}" loading="lazy"><figcaption><b>${i[1]}</b><span>${i[2]}</span></figcaption></figure>`).join('');
+const step=d=>{const c=track.querySelector('.card');track.scrollBy({left:d*(c?c.offsetWidth+22:300),behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const em=document.getElementById('em').value.trim();const sub=encodeURIComponent('Avvisatemi al lancio di Tailor Queen');const body=encodeURIComponent('Vorrei essere avvisata al lancio della collezione Tailor Queen.\nIl mio indirizzo e-mail: '+em);location.href='mailto:info@tailorqueen.com?subject='+sub+'&body='+body;document.getElementById('msg').textContent='Si aprirà la vostra app di posta: inviate il messaggio per completare l\u2019iscrizione. Grazie!';});
+}
+</script>
+</body>
+</html>
